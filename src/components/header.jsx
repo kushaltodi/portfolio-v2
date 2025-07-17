@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import menuIcon from "../assets/svg/ham-menu.svg";
 import menuCloseIcon from "../assets/svg/ham-menu-close.svg";
-import profilePic from "../assets/prfile-pic.png";
+import profilePic from "../assets/profile-pic.png";
 
 function Header() {
   const [isMenuOpen, setMenuOpen] = useState(false);
