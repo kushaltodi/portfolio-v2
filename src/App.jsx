@@ -5,6 +5,7 @@ import About from "./components/about";
 import Contact from "./components/contact";
 import Footer from "./components/footer";
 import { Analytics } from "@vercel/analytics/react"
+import { SpeedInsights } from "@vercel/speed-insights/react"
 
 function App() {
   return (
@@ -16,6 +17,7 @@ function App() {
       <Contact />
       <Footer />
       <Analytics />
+      <SpeedInsights />
     </div>
   );
 }
