@@ -4,7 +4,7 @@ import "./App.css";
 import About from "./components/about";
 import Contact from "./components/contact";
 import Footer from "./components/footer";
-import Blogs from "./components/blogs";
+import { Analytics } from "@vercel/analytics/react"
 
 function App() {
   return (
@@ -12,9 +12,10 @@ function App() {
       <Header />
       <Home />
       <About />
-      <Blogs />
+      {/* <Blogs /> */}
       <Contact />
       <Footer />
+      <Analytics />
     </div>
   );
 }
