@@ -1,4 +1,3 @@
-import React from "react";
 import headPic from "../assets/head-pic.jpg";
 
 function Navbar() {

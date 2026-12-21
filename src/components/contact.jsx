@@ -1,5 +1,3 @@
-import React from "react";
-
 function Contact() {
   return (
     <div>
@@ -11,8 +9,9 @@ function Contact() {
               Contact
             </span>
             <span className="heading-sec__sub heading-sec__sub--lt">
-              Feel free to Contact me by submitting the form below and I will
-              get back to you as soon as possible
+              I’m open to full-stack engineering roles and new projects. I can help
+              bring your business online, automate manual workflows, or add AI to your product.
+              Email me at <a href="mailto:kushaltodi2@gmail.com">kushaltodi2@gmail.com</a> or use the form below.
             </span>
           </h2>
           <div className="contact__form-container">
@@ -23,7 +22,18 @@ function Contact() {
             >
               <input type="hidden" name="form-name" value="form 1" />
               <div className="contact__form-field">
-                <label className="contact__form-label" for="name">
+                <label className="contact__form-label" htmlFor="topic">What would you like to discuss?</label>
+                <select className="contact__form-input" id="topic" name="topic" defaultValue="">
+                  <option value="">Select a topic (optional)</option>
+                  <option>Job opportunity</option>
+                  <option>New product</option>
+                  <option>Business digitization</option>
+                  <option>AI automation</option>
+                  <option>AI integration</option>
+                </select>
+              </div>
+              <div className="contact__form-field">
+                <label className="contact__form-label" htmlFor="name">
                   Name
                 </label>
                 <input
@@ -36,7 +46,7 @@ function Contact() {
                 />
               </div>
               <div className="contact__form-field">
-                <label className="contact__form-label" for="email">
+                <label className="contact__form-label" htmlFor="email">
                   Email
                 </label>
                 <input
@@ -49,7 +59,7 @@ function Contact() {
                 />
               </div>
               <div className="contact__form-field">
-                <label className="contact__form-label" for="message">
+                <label className="contact__form-label" htmlFor="message">
                   Message
                 </label>
                 <textarea
