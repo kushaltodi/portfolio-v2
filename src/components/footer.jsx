@@ -1,4 +1,3 @@
-import React from "react";
 import linkedinIcon from "../assets/png/linkedin-ico.png";
 import githubIcon from "../assets/png/github-ico.png";
 import instaIcon from "../assets/svg/insta-ico.svg";
@@ -41,7 +40,7 @@ function Footer() {
                 <a
                   target="_blank"
                   rel="noreferrer"
-                  href="https://www.instagram.com/_kushal_todi_/"
+                  href="https://www.instagram.com/kushal_todi/"
                 >
                   <img
                     className="main-footer__icon"
@@ -65,9 +64,8 @@ function Footer() {
             <div className="main-footer__row main-footer__row-2">
               <h2 className="heading heading-sm text-lt">Kushal Todi</h2>
               <p className="main-footer__short-desc">
-                Full-stack Software Engineer with a passion for architecting
-                resilient backend systems and driving intelligent automation at
-                scale.
+                Full-stack AI engineer building web products, backend systems,
+                and AI-powered automation.
               </p>
             </div>
           </div>

@@ -1,4 +1,3 @@
-import React from "react";
 import linkedinIcon from "../assets/svg/linkedin-dark.svg";
 import githubIcon from "../assets/svg/github-dark.svg";
 import instaIcon from "../assets/svg/insta-dark.svg";
@@ -8,19 +7,18 @@ function Home() {
   return (
     <div>
       {" "}
-      <section className="home-hero">
+      <section id="home" className="home-hero">
         <div className="home-hero__content">
-          <h1 className="heading-primary">Hey, I'm Kushal Todi</h1>
+          <h1 className="heading-primary">Hey, I’m Kushal Todi</h1>
           <div className="home-hero__info">
             <p className="text-primary">
-              Building future-ready solutions with a focus on system design,
-              intelligent automation, cloud-native architecture, and AI-driven
-              innovation.
+              Building full-stack web applications, integrating AI into existing products,
+              and automating everyday workflows with intelligent agents.
             </p>
           </div>
           <div className="home-hero__cta">
-            <a href="./#about" className="btn btn--bg">
-              About
+            <a href="#projects" className="btn btn--bg">
+              Projects
             </a>
           </div>
         </div>
@@ -55,7 +53,7 @@ function Home() {
           </div>
           <div className="home-hero__social">
             <a
-              href="https://www.instagram.com/_kushal_todi_/"
+              href="https://www.instagram.com/kushal_todi/"
               className="home-hero__social-icon-link"
               rel="noreferrer"
               target="_blank"
